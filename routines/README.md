@@ -6,6 +6,7 @@ A routine wires together tasks, definitions, modules, sources, artifacts, checks
 
 Examples:
 
+- onboard workspace
 - weekly review
 - create content batch
 - enrich leads
