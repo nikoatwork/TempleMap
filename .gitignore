@@ -1,0 +1,25 @@
+# Local planning / scratch notes for this instance
+arch.md
+tech-research.md
+init.md
+tasks/
+
+# Generated / local-only outputs
+.DS_Store
+.env
+.env.*
+*.log
+
+# Optional local indexes/caches
+*.sqlite
+*.sqlite3
+.qmd/
+.cache/
+
+# Keep generated artifacts/sources local unless intentionally unignored
+artifacts/**
+!artifacts/README.md
+sources/**
+!sources/README.md
+work/sessions/**
+!work/sessions/README.md
