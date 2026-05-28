@@ -9,3 +9,4 @@ Start with:
 - `how-to-wrap-up.md`
 - `consolidation-rules.md`
 - `linking-rules.md`
+- `how-to-update-template.md`
